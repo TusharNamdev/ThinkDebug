@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+
+/* Removes scrollbars globally — use carefully */
+*::-webkit-scrollbar {
+  display: none;
+}
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
